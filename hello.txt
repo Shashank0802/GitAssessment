@@ -1,1 +1,2 @@
 "Hello git! Excited to learn about you" 
+"Hotfix: critical issue resolved" 
